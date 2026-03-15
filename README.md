@@ -33,8 +33,8 @@ Building high-throughput inventory & commerce systems for QuickBooks — real-ti
 
 **Projects**
 
-[`switch-planner`](https://github.com/kushpathak/planner) &nbsp;—&nbsp; AI-powered prep tracker for engineers · React · TypeScript
-[`SleepApnea`](https://github.com/kushpathak/SleepApnea) &nbsp;—&nbsp; IoT oxygen monitoring with ML-based apnea prediction · Python
+[`switch-planner`](https://github.com/kushpathak/planner) &nbsp;—&nbsp; AI-powered prep tracker for engineers · React · TypeScript<br/>
+[`SleepApnea`](https://github.com/kushpathak/SleepApnea) &nbsp;—&nbsp; IoT oxygen monitoring with ML-based apnea prediction · Python<br/>
 [`CabAllocationProject`](https://github.com/kushpathak/CabAllocationProject) &nbsp;—&nbsp; Ride allocation engine with efficient data structures · C++
 
 ---
